@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volt Runner: Privacy Policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1f2e; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.8em; }
+</style>
+</head>
+<body>
+<h1>Volt Runner: Privacy Policy</h1>
+<p><em>Last updated: November 26, 2026</em></p>
+
+<p>This policy explains how the Volt Runner game ("the app"), published by [GladePluggedIn], handles your information.</p>
+
+<h2>Information stored on your device</h2>
+<p>The app saves your game progress (unlocked levels and best times) only on your device. This information is never sent to us. Uninstalling the app deletes it.</p>
+
+<h2>Google Play Games</h2>
+<p>If you sign in to Google Play Games, the app sends your level-clear count and sector completion times to Google Play Games leaderboards so you can compare times with other players. Google handles your Play Games profile and leaderboard data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can manage your Play Games profile and visibility in the Google Play Games app.</p>
+
+<h2>Advertising</h2>
+<p>The free version of the app shows ads served by Google AdMob. To show and measure ads, Google may collect and process information such as your device's advertising ID, IP address, approximate location derived from it, device type and app interactions with ads. Google handles this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and explains how it uses data from apps that use its services at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. Where required by law (for example in the European Economic Area and the UK), the app asks for your consent before personalized ads are shown. You can reset or delete your advertising ID, or opt out of ad personalization, in your device's Google settings.</p>
+
+<h2>In-app purchase</h2>
+<p>You can buy "Remove Ads" through Google Play. Google processes the payment; we never see your payment details. The app only checks with Google Play whether your account owns the purchase so it can turn ads off and restore your purchase on a new device.</p>
+
+<h2>What we do not collect</h2>
+<p>We do not collect, store or sell your personal information ourselves, and we do not run our own analytics. The app does not ask for your location, contacts, camera or microphone.</p>
+
+<h2>Children</h2>
+<p>The app does not knowingly collect personal information from children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and the date above.</p>
+
+<h2>Contact</h2>
+<p>Questions? Email [kncpaints@gmail.com].</p>
+</body>
+</html>
